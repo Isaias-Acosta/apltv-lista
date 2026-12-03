@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://192.168.18.24:8000/epg.xml.gz"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/Isaias-Acosta/apltv-lista/main/epg.xml.gz"
 #EXTINF:-1 tvg-id="36TVHuacho.pe@SD" tvg-name="36 TV Huacho (720p)" tvg-logo="https://i.imgur.com/F4NZM3s.jpeg" group-title="Perú / Locales",36 TV Huacho (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" tvg-name="A&amp;E Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Perú / Locales",A&E Latin America (1080p)
